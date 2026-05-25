@@ -1,0 +1,151 @@
+# Viral Post Analysis Report: "Claude" on X (Twitter)
+
+## 1. Common Themes & Meanings
+
+The dataset reveals **6 dominant content buckets**, ranked by frequency:
+
+| Theme | % Share | Example Angle |
+|---|---|---|
+| **"Free Course/Workshop" repackaging** | ~30% | "Anthropic's team just dropped a 24-min workshop..." |
+| **"Prompt Lists" (7/10/12 prompts)** | ~20% | "Here are 7 prompts that replace a $500/hr manager" |
+| **Replacing high-salary jobs/tools** | ~15% | "Claude can now do SEO like a $10K/month agency" |
+| **Money-making case studies** | ~10% | "$50 → $2,980 in 48 hours", "$43K in 30 days" |
+| **Insider/Authority leaks** | ~10% | "The guy who BUILT Claude Code just shared..." |
+| **Official Anthropic product launches** | ~10% | "Introducing Claude Design / Cowork / Excel" |
+| **"Stop doing X, do Y"** correction posts | ~5% | "Stop telling Claude 'do this'..." |
+
+**Meta-insight:** The most viral content isn't *about* Claude — it's about **what Claude lets you replace, skip, or steal back** (money, time, expensive courses, jobs).
+
+---
+
+## 2. Hook Structure & CTR Triggers
+
+### The 7 Repeatable Hook Formulas:
+
+**A. The "BREAKING" Pattern Interrupt (highest frequency)**
+> 🚨 BREAKING: Claude can now [do high-status thing] like a [$X/hr professional] (for free).
+
+Triggers: urgency + authority + price anchor + free.
+
+**B. The "Insider Drop" Hook**
+> "The engineer who built Claude Code just dropped a 28-minute video..."
+> "I'm Boris and I created Claude Code..."
+
+Triggers: source credibility + exclusivity ("just dropped" = recency bias).
+
+**C. The "Instead of Netflix" Opportunity Cost Frame**
+> "INSTEAD OF WATCHING NETFLIX TONIGHT. Spend 1 hour with this."
+
+Triggers: guilt + identity ("are you the kind of person who…") + binary choice.
+
+**D. The Price Anchor / Value Comparison**
+> "Worth more than every $500 course you almost bought."
+> "I've seen $300 courses that don't cover what they teach in the first 8 minutes."
+
+Triggers: loss aversion + reciprocity ("they're giving you something worth $X").
+
+**E. The Specific Numerical Result (story hook)**
+> "I gave AI $50 and told it 'pay for yourself or you die.' 48 hours later it turned $50 into $2,980."
+> "Maya is four .md files on a macbook... cleared $43,000 in 30 days."
+
+Triggers: curiosity gap + concrete numbers (System 1 trust).
+
+**F. The Confession / Self-Deprecating Greentext**
+> "> uso Claude 6 meses / > siento que me falta algo / > todos parecen sacarle más partido..."
+
+Triggers: relatability + social proof of inadequacy → resolution.
+
+**G. The Contrarian Correction**
+> "Stop telling Claude 'do this.' You're treating a senior AI like a junior intern."
+> "9 out of 10 people are giving prompts wrong" (Japanese post)
+
+Triggers: ego threat + curiosity gap (Am I one of the 90%?).
+
+### Common CTR Triggers Across All Hooks:
+- **🚨 emoji + ALL CAPS** in line 1 (mimics news alert)
+- **Specific numbers** (24 min, $300, 7 prompts, 47 listings) — never round
+- **"Free / $0 / No paywall"** within first 3 lines
+- **Recency words**: "just dropped," "now," "yesterday"
+- **"Bookmark this / Save this before it disappears"** = artificial scarcity
+
+---
+
+## 3. Emotional Triggers & Behavioral Biology
+
+Why people *share* (not just read):
+
+| Driver | Mechanism | Example |
+|---|---|---|
+| **FOMO** (loss aversion) | Dopamine spike from threat of missing edge | "If you're not using Claude at your job, you're already behind" |
+| **Status signaling** | Sharing = "I'm in the know, ahead of the curve" | "Most people will scroll past this. Don't be most people." |
+| **Tribal in-group / out-group** | Creates "us (smart adopters) vs. them (Netflix watchers)" | "The people who skip this will…" |
+| **Cognitive ease + low commitment** | "Save for later" = guilt-free bookmark, social proof to author | Repeated "(Save this)" CTA |
+| **Authority transference** | Borrowed credibility from Anthropic/Stanford/Goldman Sachs | "Same cert Deloitte trains 15,000 employees on" |
+| **Curiosity gap (Zeigarnik effect)** | Truncated post forces click to resolve tension | "Here's the part nobody is talking about: >" |
+| **Reward anticipation** | Promised dollar amounts ($43K, $300/day, $1.5M) | "17 ways to make $300/day with Claude" |
+
+**Behavioral biology core:** these posts hijack the **"information as survival resource"** instinct. Framing Claude knowledge as the difference between economic survival (job, money) and extinction ("you're already behind") triggers the same primitive circuits as food scarcity.
+
+---
+
+## 4. Formatting & Visual Rhythm
+
+### Universal Structural Patterns:
+
+**Length:** 90% of viral posts are 3–8 short lines. Almost zero dense paragraphs.
+
+**Line 1:** ALL CAPS, emoji, or single bold claim. Never a full sentence with subordinate clauses.
+
+**The "Staircase" Rhythm:**
+```
+Big claim.
+↓
+Single specific number.
+↓
+Single short benefit line.
+↓
+"Bookmark this." / CTA.
+```
+
+**Whitespace as Weapon:** Aggressive line breaks every 5–10 words. Each line is a "frame" the eye consumes individually — keeps AVD (scroll-velocity) low.
+
+**Emoji Usage:**
+- 🚨 = breaking news (most common)
+- 🔖 = bookmark CTA
+- 👇 = "scroll for more"
+- 💀 / ❤️‍🔥 = personality marker
+- Never more than 2–3 emojis total; always functional
+
+**List Conventions:**
+- "Here are 7 prompts…" (odd numbers: 7, 9, 12 outperform 10)
+- Use of `>` (greentext) for storytelling
+- Numbered steps (1. 2. 3.) for tutorials
+
+**Sentence Length:** Average 5–9 words. Fragments are normal. Periods every clause for rhythm: *"Free. No signup. No paywall."*
+
+**Power Words Cluster:** *just, now, breaking, leaked, hidden, insane, actually, finally, fully, free, real, exact*
+
+---
+
+## 5. Marketer's Conclusion: 3 Rules for a Viral Claude Post
+
+### Rule 1: **Lead with Replacement, Not Features**
+Don't describe what Claude does — describe **what expensive thing it replaces.** Frame every output as "Claude now does [$X/hour professional's job] for free." The viral unit is *substitution value*, not capability. Anchor to a salary, a tool price, or a course price within the first two lines.
+
+### Rule 2: **Wrap Information in Authority + Urgency + Scarcity Triad**
+Every viral post combines three signals:
+- **Authority** ("the engineer who BUILT Claude Code," "Anthropic just," "Stanford")
+- **Urgency** ("just dropped," "yesterday," 🚨 BREAKING)
+- **Artificial scarcity** ("save before it goes viral," "bookmark before you forget")
+
+Missing any one of these collapses the share rate. Together they trigger the "limited-resource opportunity" instinct that drives retweets faster than the actual content can be read.
+
+### Rule 3: **Format for the Scroll, Not the Reader**
+Write so the **first 3 lines deliver 100% of the value proposition** — assume no one reads past them. Then use:
+- ALL CAPS or 🚨 on line 1
+- One specific number (24 min, $300, 7 prompts) in lines 1–2
+- Aggressive line breaks (one idea per line)
+- A "Bookmark/Save this" close
+- Truncate the meat with "..." or `>` to weaponize the "Show more" click as your CTR mechanism
+
+**Bonus pattern to steal:** The "Netflix vs. Skill" frame is the single highest-replicated opportunity-cost hook in the dataset. Any time you can pit Claude against a passive activity ("Instead of [low-status leisure], spend [time] on [Claude artifact]"), you tap moral identity + FOMO simultaneously.

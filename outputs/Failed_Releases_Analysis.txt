@@ -1,0 +1,404 @@
+=== АНАЛИЗ ПРОВАЛЬНЫХ РЕЛИЗОВ (АНТИ-ВИРАЛЬНОСТЬ) ===
+Сортировка: от наименьшего коэффициента конверсии подписчиков в просмотры к наибольшему.
+Всего проанализировано постов: 57
+================================================================================
+
+[1] 🏢 @higgsfield (Подписчиков: 73608) | Дата: 2026-04-05
+📊 Доля охвата от аудитории (Flop Score): 0.03164x
+👁 Охваты: 2329 | 🔄 Ретвиты: 8 | 💾 Закладки: 2
+🖼 Наличие медиа: No
+🔗 ID Твита: 2040739741960941793
+📝 Текст: こんにちは! We have great news 🌅  “Dreamina-Seedance 2.0” on Higgsfield is now available in Japan 🇯🇵 https://t.co/NdaUwuajSt
+--------------------------------------------------------------------------------
+[2] 🏢 @AnthropicAI (Подписчиков: 1278966) | Дата: 2025-12-02
+📊 Доля охвата от аудитории (Flop Score): 0.08476x
+👁 Охваты: 108401 | 🔄 Ретвиты: 97 | 💾 Закладки: 149
+🖼 Наличие медиа: No
+🔗 ID Твита: 1995856609692844351
+📝 Текст: In partnership with @GivingTuesday, we're launching Claude for Nonprofits.  It has discounted plans, new integrations, and free training to help nonprofits spend less time on admin and more time on their missions: https://t.co/aQJFzLXUTO
+--------------------------------------------------------------------------------
+[3] 🏢 @AnthropicAI (Подписчиков: 1278962) | Дата: 2025-12-03
+📊 Доля охвата от аудитории (Flop Score): 0.10809x
+👁 Охваты: 138245 | 🔄 Ретвиты: 80 | 💾 Закладки: 157
+🖼 Наличие медиа: No
+🔗 ID Твита: 1996327475492868292
+📝 Текст: We're expanding our partnership with @Snowflake in a multi-year, $200 million agreement.  Claude is now available to more than 12,600 Snowflake customers, helping businesses to quickly and easily get accurate answers from their trusted enterprise data, while maintaining rigorous
+--------------------------------------------------------------------------------
+[4] 🏢 @AnthropicAI (Подписчиков: 1276747) | Дата: 2026-05-07
+📊 Доля охвата от аудитории (Flop Score): 0.13188x
+👁 Охваты: 168378 | 🔄 Ретвиты: 120 | 💾 Закладки: 454
+🖼 Наличие медиа: No
+🔗 ID Твита: 2052494460966019137
+📝 Текст: We’re donating Petri, our open-source alignment tool, to @meridianlabs_ai, so its development can continue independently.  Working with Meridian Labs, we’ve also released a major update that improves the adaptability, realism, and depth of Petri’s tests.  https://t.co/CyicsIScJi
+--------------------------------------------------------------------------------
+[5] 🏢 @openclaw (Подписчиков: 535165) | Дата: 2026-05-06
+📊 Доля охвата от аудитории (Flop Score): 0.14203x
+👁 Охваты: 76007 | 🔄 Ретвиты: 87 | 💾 Закладки: 119
+🖼 Наличие медиа: No
+🔗 ID Твита: 2051952017900265634
+📝 Текст: OpenClaw 2026.5.5 🦞  💬 Feishu, LINE, Telegram, Discord fixes 🖥️ Control UI/TUI stay responsive 🔌 Plugins update without losing SDK links 🛠️ Gateway status/restarts clearer  Tiny bugfix release. Extremely tiny. https://t.co/tGpnXqlXdm
+--------------------------------------------------------------------------------
+[6] 🏢 @AnthropicAI (Подписчиков: 1278993) | Дата: 2026-01-15
+📊 Доля охвата от аудитории (Flop Score): 0.14898x
+👁 Охваты: 190538 | 🔄 Ретвиты: 132 | 💾 Закладки: 419
+🖼 Наличие медиа: No
+🔗 ID Твита: 2011912293131653199
+📝 Текст: Since launching our AI for Science program, we’ve been working with scientists to understand how AI is accelerating progress.  We spoke with 3 labs where Claude is reshaping research—and starting to point towards novel scientific insights and discoveries. https://t.co/WAvghBlbsC
+--------------------------------------------------------------------------------
+[7] 🏢 @openclaw (Подписчиков: 535503) | Дата: 2026-03-31
+📊 Доля охвата от аудитории (Flop Score): 0.17255x
+👁 Охваты: 92401 | 🔄 Ретвиты: 79 | 💾 Закладки: 63
+🖼 Наличие медиа: No
+🔗 ID Твита: 2039100191324979580
+📝 Текст: Huge thanks to @NVIDIAAI for supporting full-time engineering work on OpenClaw hardening.  A lot of careful security and reliability improvements landed over the last few releases, and that investment is paying off.
+--------------------------------------------------------------------------------
+[8] 🏢 @openclaw (Подписчиков: 535163) | Дата: 2026-05-06
+📊 Доля охвата от аудитории (Flop Score): 0.20657x
+👁 Охваты: 110549 | 🔄 Ретвиты: 63 | 💾 Закладки: 128
+🖼 Наличие медиа: No
+🔗 ID Твита: 2052096219233587451
+📝 Текст: OpenClaw 2026.5.6 🦞  🩺 doctor leaves Codex OAuth routes alone 🔌 plugin fetch handles odd headers 🌐 web_fetch cleans up timeouts  Small maintenance release: https://t.co/VkjTYkoy7V
+--------------------------------------------------------------------------------
+[9] 🏢 @openclaw (Подписчиков: 535154) | Дата: 2026-05-07
+📊 Доля охвата от аудитории (Flop Score): 0.21684x
+👁 Охваты: 116044 | 🔄 Ретвиты: 98 | 💾 Закладки: 137
+🖼 Наличие медиа: No
+🔗 ID Твита: 2052508303687651717
+📝 Текст: OpenClaw 2026.5.7 🦞  🔐 Native command + Active Memory auth tightened 📣 Telegram access groups fixed 🧰 Channels list + cron JSON cleaned up 🔌 Plugin install/update repairs hardened  Boring fixes, useful boring. https://t.co/xDRJpUf34h
+--------------------------------------------------------------------------------
+[10] 🏢 @openclaw (Подписчиков: 535086) | Дата: 2026-05-15
+📊 Доля охвата от аудитории (Flop Score): 0.26874x
+👁 Охваты: 143798 | 🔄 Ретвиты: 78 | 💾 Закладки: 165
+🖼 Наличие медиа: No
+🔗 ID Твита: 2055273947537490422
+📝 Текст: The latest OpenClaw release is ~3.5x faster 🦞  We run end-to-end RTT tests against every published npm release, every 6 hours, over real message channels (here: Telegram, using the brand new bot-to-bot communication). No more silent regressions.  Runners are all running on https://t.co/5shSGBIccb
+--------------------------------------------------------------------------------
+[11] 🏢 @openclaw (Подписчиков: 535210) | Дата: 2026-04-22
+📊 Доля охвата от аудитории (Flop Score): 0.28695x
+👁 Охваты: 153581 | 🔄 Ретвиты: 100 | 💾 Закладки: 173
+🖼 Наличие медиа: No
+🔗 ID Твита: 2046807838459125990
+📝 Текст: OpenClaw 2026.4.21 🦞  🖼️ OpenAI Image 2 🔧 npm update repair for bundled plugins 🐳 Docker E2E coverage for channel deps 🩹 Low-risk fixes backported  Tiny release. Useful claws. https://t.co/Uo9aFpzB9L
+--------------------------------------------------------------------------------
+[12] 🏢 @openclaw (Подписчиков: 535171) | Дата: 2026-05-05
+📊 Доля охвата от аудитории (Flop Score): 0.29998x
+👁 Охваты: 160541 | 🔄 Ретвиты: 90 | 💾 Закладки: 151
+🖼 Наличие медиа: No
+🔗 ID Твита: 2051582130417721696
+📝 Текст: OpenClaw 2026.5.4 🦞  🧩 Cleaner plugin installs + updates ⚡ Faster Gateway startup paths 🛠️ Better doctor/repair hints 🪟 Windows + Discord reliability fixes  The release where boring got fast. https://t.co/rYtEhe9Tjm
+--------------------------------------------------------------------------------
+[13] 🏢 @openclaw (Подписчиков: 535176) | Дата: 2026-05-04
+📊 Доля охвата от аудитории (Flop Score): 0.33009x
+👁 Охваты: 176658 | 🔄 Ретвиты: 107 | 💾 Закладки: 193
+🖼 Наличие медиа: No
+🔗 ID Твита: 2051218126218445289
+📝 Текст: OpenClaw 2026.5.3 🦞  📁 File transfer for paired nodes 🧭 /steer + /side for live agent control 🔌 Plugin installs/updates hardened 🛠️ Channel + upgrade fixes  Big release, fewer paper cuts. https://t.co/y8QATTAP1L
+--------------------------------------------------------------------------------
+[14] 🏢 @AnthropicAI (Подписчиков: 1279176) | Дата: 2026-03-23
+📊 Доля охвата от аудитории (Flop Score): 0.33688x
+👁 Охваты: 430928 | 🔄 Ретвиты: 646 | 💾 Закладки: 1928
+🖼 Наличие медиа: No
+🔗 ID Твита: 2036179042081317370
+📝 Текст: Introducing the Anthropic Science Blog.  Increasing the pace of scientific progress is a core part of Anthropic’s mission. The Science Blog will feature new research and stories of how scientists are using AI to accelerate their work.  Read the intro: https://t.co/1P9BDyX3xG
+--------------------------------------------------------------------------------
+[15] 🏢 @higgsfield (Подписчиков: 73615) | Дата: 2026-03-16
+📊 Доля охвата от аудитории (Flop Score): 0.34049x
+👁 Охваты: 25065 | 🔄 Ретвиты: 222 | 💾 Закладки: 35
+🖼 Наличие медиа: No
+🔗 ID Твита: 2033584817099739348
+📝 Текст: ⚡ IT’S TOMORROW! ⚡  Tomorrow we reveal the winners of the Higgsfield Action Contest. 🧩  📅 March 17 - 3PM PT  The winners will be officially announced on our YouTube livestream at the link below. 🚀  See you there! https://t.co/zmYNQJWjOI
+--------------------------------------------------------------------------------
+[16] 🏢 @openclaw (Подписчиков: 535208) | Дата: 2026-04-23
+📊 Доля охвата от аудитории (Flop Score): 0.36986x
+👁 Охваты: 197953 | 🔄 Ретвиты: 137 | 💾 Закладки: 194
+🖼 Наличие медиа: No
+🔗 ID Твита: 2047338834648555793
+📝 Текст: OpenClaw 2026.4.22 🦞  🧠 Tencent Hy3 joins the model list 🖼️ Grok image + voice tools 🧰 Local TUI + /models add 📦 Auto-install plugins + diagnostics export  Big release, tiny release notes... kidding. https://t.co/RpyRLtaNlv
+--------------------------------------------------------------------------------
+[17] 🏢 @openclaw (Подписчиков: 535500) | Дата: 2026-04-16
+📊 Доля охвата от аудитории (Flop Score): 0.39988x
+👁 Охваты: 214138 | 🔄 Ретвиты: 202 | 💾 Закладки: 387
+🖼 Наличие медиа: No
+🔗 ID Твита: 2044919054402752638
+📝 Текст: OpenClaw 2026.4.15 🦞  🤖 Anthropic Opus 4.7 support 🗣️ Gemini TTS in bundled 🧠 Slimmer context + bounded memory reads 🔧 Codex transport self-heal, safer tool/media handling ✨ Pile of update/channel fixes  Good boring release. https://t.co/jiLmr1Bxep
+--------------------------------------------------------------------------------
+[18] 🏢 @openclaw (Подписчиков: 535508) | Дата: 2026-02-13
+📊 Доля охвата от аудитории (Flop Score): 0.44280x
+👁 Охваты: 237121 | 🔄 Ретвиты: 161 | 💾 Закладки: 431
+🖼 Наличие медиа: No
+🔗 ID Твита: 2022138828925120737
+📝 Текст: 🦞 The OpenClaw community is something else.  Meetups popping up everywhere — SF, London, Hong Kong, Vancouver, Seoul, Austin, Miami, Nashville, Monterrey...  Y'all are building this thing together and it's beautiful. Find one near you 👇 https://t.co/H24digHADR
+--------------------------------------------------------------------------------
+[19] 🏢 @higgsfield (Подписчиков: 73613) | Дата: 2026-04-15
+📊 Доля охвата от аудитории (Flop Score): 0.46655x
+👁 Охваты: 34344 | 🔄 Ретвиты: 186 | 💾 Закладки: 109
+🖼 Наличие медиа: No
+🔗 ID Твита: 2044446897574953006
+📝 Текст: Introducing "DEM" - DirtyCtrl Music Video, made using Higgsfield Seedance 2.0.  Produced using Soul Cinema for character consistency and Seedance 2.0 for dynamic movement, "DEM" Music Video pushes the boundary of what AI filmmaking can feel like.  Peak cinematic world-building, https://t.co/kRI6HilWiU
+--------------------------------------------------------------------------------
+[20] 🏢 @openclaw (Подписчиков: 535198) | Дата: 2026-04-24
+📊 Доля охвата от аудитории (Flop Score): 0.50102x
+👁 Охваты: 268145 | 🔄 Ретвиты: 181 | 💾 Закладки: 353
+🖼 Наличие медиа: No
+🔗 ID Твита: 2047722880939511885
+📝 Текст: OpenClaw 2026.4.23 🦞  🧠 GPT-5.5 lands 🎨 Image gen/editing: Codex OAuth + OpenRouter 🧵 Forked-context subagents 💬 Telegram, Slack + WhatsApp polish 🛠️ Install/update fixes  Sharper models, smoother claws. https://t.co/9Ucwi3NMQI
+--------------------------------------------------------------------------------
+[21] 🏢 @openclaw (Подписчиков: 535190) | Дата: 2026-04-27
+📊 Доля охвата от аудитории (Flop Score): 0.62675x
+👁 Охваты: 335432 | 🔄 Ретвиты: 134 | 💾 Закладки: 332
+🖼 Наличие медиа: No
+🔗 ID Твита: 2048745795776557337
+📝 Текст: OpenClaw 2026.4.25 🦞  🔊 TTS got serious 🧩 Plugins start faster 📊 OTEL can see the weird stuff 🛠️ Browser + install/update fixes  Less mystery, more machinery. https://t.co/irFdvzHWAv
+--------------------------------------------------------------------------------
+[22] 🏢 @openclaw (Подписчиков: 535496) | Дата: 2026-02-05
+📊 Доля охвата от аудитории (Flop Score): 0.65957x
+👁 Охваты: 353197 | 🔄 Ретвиты: 254 | 💾 Закладки: 669
+🖼 Наличие медиа: No
+🔗 ID Твита: 2019321375207616720
+📝 Текст: OpenClaw 2026.2.3 🦞  ☁️ Cloudflare AI Gateway support 🌙 Moonshot provider (hello China 🇨🇳) 📢 Cron announces its own summaries 🔒 Security hardening  First ClawCon in the books. No, you weren't invited. https://t.co/gJkgHLmaGO
+--------------------------------------------------------------------------------
+[23] 🏢 @openclaw (Подписчиков: 535508) | Дата: 2026-04-11
+📊 Доля охвата от аудитории (Flop Score): 0.68203x
+👁 Охваты: 365234 | 🔄 Ретвиты: 223 | 💾 Закладки: 595
+🖼 Наличие медиа: No
+🔗 ID Твита: 2042811598058742012
+📝 Текст: OpenClaw 2026.4.10 🦞  🧠 Active Memory plugin 🎙️ local MLX Talk mode 🤖 Codex app-server harness plugin 🧾 Teams pins/reactions/read actions 🛡️ SSRF hardening + launchd fixes  stability, but with attitude🦞 https://t.co/PW7WDumTf1
+--------------------------------------------------------------------------------
+[24] 🏢 @openclaw (Подписчиков: 535190) | Дата: 2026-04-28
+📊 Доля охвата от аудитории (Flop Score): 0.70112x
+👁 Охваты: 375234 | 🔄 Ретвиты: 189 | 💾 Закладки: 543
+🖼 Наличие медиа: No
+🔗 ID Твита: 2048950588948230568
+📝 Текст: OpenClaw 2026.4.26 🦞  🎙️ Google Live Talk 🦙 Better Ollama/local models 🧳 Bring over Claude + Hermes setups 🔐 One-command Matrix E2EE  Big release. Local models eat well. https://t.co/90QZLfSUhC
+--------------------------------------------------------------------------------
+[25] 🏢 @openclaw (Подписчиков: 535503) | Дата: 2026-03-31
+📊 Доля охвата от аудитории (Flop Score): 0.74561x
+👁 Охваты: 399278 | 🔄 Ретвиты: 225 | 💾 Закладки: 426
+🖼 Наличие медиа: No
+🔗 ID Твита: 2039095081215672584
+📝 Текст: OpenClaw 2026.3.31 🦞  🇨🇳 Bundled QQ Bot — private, group, and guild chat + media 📹 LINE now sends images, video, and audio 🧵 Real background task flows: list, show, cancel 🇯🇵 Better CJK: context, memory, and TTS  OpenClaw's next release has been leaked🦞https://t.co/EntA23WzSz
+--------------------------------------------------------------------------------
+[26] 🏢 @AnthropicAI (Подписчиков: 1279176) | Дата: 2026-04-20
+📊 Доля охвата от аудитории (Flop Score): 0.75788x
+👁 Охваты: 969456 | 🔄 Ретвиты: 628 | 💾 Закладки: 3622
+🖼 Наличие медиа: No
+🔗 ID Твита: 2046362119755727256
+📝 Текст: We're launching the Anthropic STEM Fellows Program.   AI will accelerate progress in science and engineering. We're looking for experts across these fields to work alongside our research teams on specific projects over a few months.  Learn more and apply: https://t.co/MoF60j53pX
+--------------------------------------------------------------------------------
+[27] 🏢 @openclaw (Подписчиков: 535181) | Дата: 2026-05-03
+📊 Доля охвата от аудитории (Flop Score): 0.79072x
+👁 Охваты: 423176 | 🔄 Ретвиты: 198 | 💾 Закладки: 391
+🖼 Наличие медиа: No
+🔗 ID Твита: 2050735037230801042
+📝 Текст: OpenClaw 2026.5.2 🦞  🧠 xAI Grok 4.3 🔌 Plugin installs/updates are sturdier ⚡ Gateway + agent hot paths are leaner 💬 Discord, Slack, Telegram, WhatsApp fixes 🎙️ TTS, Realtime, web search, voice-call polish  Less drama. More uptime. https://t.co/ImwxFzaO9X
+--------------------------------------------------------------------------------
+[28] 🏢 @higgsfield (Подписчиков: 73613) | Дата: 2026-04-15
+📊 Доля охвата от аудитории (Flop Score): 0.81256x
+👁 Охваты: 59815 | 🔄 Ретвиты: 253 | 💾 Закладки: 284
+🖼 Наличие медиа: No
+🔗 ID Твита: 2044533035895558648
+📝 Текст: Introducing Cinema Studio 3.5, powered by Seedance 2.0: your personal AI director.  Built on learnings from Arena Zero, Zephyr, and a growing number of original productions, Cinema Studio 3.5 brings the creative process directly to you.  The integrated assistant analyzes your https://t.co/T6hrsKxurf
+--------------------------------------------------------------------------------
+[29] 🏢 @openclaw (Подписчиков: 535503) | Дата: 2026-04-14
+📊 Доля охвата от аудитории (Flop Score): 0.83051x
+👁 Охваты: 444743 | 🔄 Ретвиты: 203 | 💾 Закладки: 359
+🖼 Наличие медиа: No
+🔗 ID Твита: 2044042546976883063
+📝 Текст: OpenClaw 2026.4.14 🦞  More reliability updates:  ✨ Smarter GPT-5.4 routing and recovery 🌐 Chrome/CDP improvements 🧵 Subagents no longer get stuck 💬 Slack/Telegram/Discord fixes ⚡️ Various performance improvements  Was sleeping, and we still shipped. https://t.co/krJ2gRQSbM
+--------------------------------------------------------------------------------
+[30] 🏢 @openclaw (Подписчиков: 535494) | Дата: 2026-02-23
+📊 Доля охвата от аудитории (Flop Score): 0.85529x
+👁 Охваты: 458004 | 🔄 Ретвиты: 320 | 💾 Закладки: 1026
+🖼 Наличие медиа: No
+🔗 ID Твита: 2025785584241844727
+📝 Текст: OpenClaw 2026.2.22 🦞  🥐 @MistralAI (chat + mem + voice) 🌍 Multilingual memory (ES/PT/JP/KO/AR) 🔄 Built-in auto-updater (off by default) 🔧 Cron: parallel runs 🛡️ 40+ security hardening fixes  And a browser extension that actually stays connected. https://t.co/TTcU65o69W
+--------------------------------------------------------------------------------
+[31] 🏢 @higgsfield (Подписчиков: 73608) | Дата: 2026-04-05
+📊 Доля охвата от аудитории (Flop Score): 1.06832x
+👁 Охваты: 78637 | 🔄 Ретвиты: 208 | 💾 Закладки: 57
+🖼 Наличие медиа: No
+🔗 ID Твита: 2040744289714725106
+📝 Текст: こんにちは! We have great news 🌅  “Dreamina-Seedance 2.0” on Higgsfield is now available in Japan as well 🇯🇵 https://t.co/NdaUwuajSt
+--------------------------------------------------------------------------------
+[32] 🏢 @AnthropicAI (Подписчиков: 1278958) | Дата: 2025-12-04
+📊 Доля охвата от аудитории (Flop Score): 1.13738x
+👁 Охваты: 1454663 | 🔄 Ретвиты: 402 | 💾 Закладки: 2380
+🖼 Наличие медиа: No
+🔗 ID Твита: 1996627123021426919
+📝 Текст: We’re launching Anthropic Interviewer, a new tool to help us understand people’s perspectives on AI.  It’s now available at https://t.co/W8P36sPQBy for a week-long pilot.
+--------------------------------------------------------------------------------
+[33] 🏢 @AnthropicAI (Подписчиков: 1279019) | Дата: 2026-02-16
+📊 Доля охвата от аудитории (Flop Score): 1.14466x
+👁 Охваты: 1464048 | 🔄 Ретвиты: 840 | 💾 Закладки: 930
+🖼 Наличие медиа: No
+🔗 ID Твита: 2023322514206957688
+📝 Текст: We’re officially opening our Bengaluru office—our new home base in India, and Anthropic's second office in Asia-Pacific.  India is our second-largest market for https://t.co/RxKnLNNcNR. We’re launching new partnerships to deepen our long-term commitment: https://t.co/q94L1Hesq1
+--------------------------------------------------------------------------------
+[34] 🏢 @higgsfield (Подписчиков: 73613) | Дата: 2026-03-03
+📊 Доля охвата от аудитории (Flop Score): 1.20534x
+👁 Охваты: 88729 | 🔄 Ретвиты: 219 | 💾 Закладки: 172
+🖼 Наличие медиа: No
+🔗 ID Твита: 2028918594621587868
+📝 Текст: We’re finally breaking the silence 🔊 Meet Higgsfield Audio, our all-in-one AI audio generator.  Higgsfield is now the ultimate full-cycle AI content production platform.  🧩 Give a voice to any of your text with 21 voice presets 🧩 Change the voice in any of your videos 🧩 https://t.co/YmKkhAqqpY
+--------------------------------------------------------------------------------
+[35] 🏢 @openclaw (Подписчиков: 535506) | Дата: 2026-02-15
+📊 Доля охвата от аудитории (Flop Score): 1.37623x
+👁 Охваты: 736980 | 🔄 Ретвиты: 383 | 💾 Закладки: 1133
+🖼 Наличие медиа: No
+🔗 ID Твита: 2022880208664301599
+📝 Текст: 🦞 OpenClaw 2026.2.14 is live  🔒 50+ security hardening fixes ⚡ Way faster test suite 🛠️ File boundary parity across tools 🐛 Tons of bug fixes from the maintainer crew  Valentine's Day release: full of love and paranoia 💕 https://t.co/BqXyomZATm
+--------------------------------------------------------------------------------
+[36] 🏢 @AnthropicAI (Подписчиков: 1279071) | Дата: 2026-03-11
+📊 Доля охвата от аудитории (Flop Score): 1.51783x
+👁 Охваты: 1941417 | 🔄 Ретвиты: 715 | 💾 Закладки: 3014
+🖼 Наличие медиа: No
+🔗 ID Твита: 2031674087374815577
+📝 Текст: Introducing The Anthropic Institute, a new effort to advance the public conversation about powerful AI.  https://t.co/M7vi9oRuYi
+--------------------------------------------------------------------------------
+[37] 🏢 @higgsfield (Подписчиков: 73380) | Дата: 2026-05-07
+📊 Доля охвата от аудитории (Flop Score): 1.66314x
+👁 Охваты: 122041 | 🔄 Ретвиты: 194 | 💾 Закладки: 1225
+🖼 Наличие медиа: No
+🔗 ID Твита: 2052393128225919051
+📝 Текст: Higgsfield releases Ad Reference.  Feed it your own top-performing videos and it recreates the format automatically, on the platform and via MCP.  Works on Claude, Hermes, OpenClaw, and other AI agents.  Built for content pipelines and marketing teams running creatives at scale. https://t.co/k7Hbja25Jm
+--------------------------------------------------------------------------------
+[38] 🏢 @openclaw (Подписчиков: 535497) | Дата: 2026-02-19
+📊 Доля охвата от аудитории (Flop Score): 1.79338x
+👁 Охваты: 960349 | 🔄 Ретвиты: 449 | 💾 Закладки: 1738
+🖼 Наличие медиа: No
+🔗 ID Твита: 2024541607240904934
+📝 Текст: 🦞 OpenClaw 2026.2.19  ⌚️ Apple Watch  MVP 🔧 Gateway auth &amp; device management 🔌 OTEL v2 migration + plugin/hooks hardening 🔒 40+ security hardening fixes 🖥️ Dashboard now nudges you to update — stay secure, stay current  Biggest hardening drop yet!🛡️ https://t.co/iRIQijGXQH
+--------------------------------------------------------------------------------
+[39] 🏢 @higgsfield (Подписчиков: 73389) | Дата: 2026-04-23
+📊 Доля охвата от аудитории (Flop Score): 1.85092x
+👁 Охваты: 135837 | 🔄 Ретвиты: 357 | 💾 Закладки: 258
+🖼 Наличие медиа: No
+🔗 ID Твита: 2047330865693458630
+📝 Текст: Kling 3.0 is now available in 4K on Higgsfield.  Native output from the model, not upscaled in post.  Generate ads, film, and broadcast-ready footage directly from your prompt. https://t.co/xEazERAvqQ
+--------------------------------------------------------------------------------
+[40] 🏢 @higgsfield (Подписчиков: 73615) | Дата: 2026-04-14
+📊 Доля охвата от аудитории (Flop Score): 1.98657x
+👁 Охваты: 146241 | 🔄 Ретвиты: 133 | 💾 Закладки: 463
+🖼 Наличие медиа: No
+🔗 ID Твита: 2044163123268177929
+📝 Текст: Introducing URL-to-Ad inside Higgsfield Marketing Studio: paste a product link, pick a style, get a finished video ad. Powered by Seedance 2.0.  Choose from 9 styles including UGC, Hyper Motion, Tutorial, Unboxing, Product Review, TV Spot, Virtual Try On, and more.  Today is the https://t.co/oedV7g1pl6
+--------------------------------------------------------------------------------
+[41] 🏢 @AnthropicAI (Подписчиков: 1279073) | Дата: 2026-02-11
+📊 Доля охвата от аудитории (Flop Score): 2.10517x
+👁 Охваты: 2692672 | 🔄 Ретвиты: 404 | 💾 Закладки: 1660
+🖼 Наличие медиа: No
+🔗 ID Твита: 2021397952791707696
+📝 Текст: When we released Claude Opus 4.5, we knew future models would be close to our AI Safety Level 4 threshold for autonomous AI R&amp;D. We therefore committed to writing sabotage risk reports for future frontier models.  Today we’re delivering on that commitment for Claude Opus 4.6.
+--------------------------------------------------------------------------------
+[42] 🏢 @higgsfield (Подписчиков: 73616) | Дата: 2026-03-30
+📊 Доля охвата от аудитории (Flop Score): 2.76728x
+👁 Охваты: 203716 | 🔄 Ретвиты: 321 | 💾 Закладки: 164
+🖼 Наличие медиа: No
+🔗 ID Твита: 2038682222795124866
+📝 Текст: We’re giving 70% OFF for our BIRTHDAY! The most AFFORDABLE prices EVER are ON!  We dominated the industry with: 22M+ users 4B+ social media reach 200+ product features launched  To celebrate, enjoy Up to 65% OFF individual plans Up to 70% OFF business plans  This is all thanks to https://t.co/3bJFrWjbnX
+--------------------------------------------------------------------------------
+[43] 🏢 @openclaw (Подписчиков: 535515) | Дата: 2026-03-08
+📊 Доля охвата от аудитории (Flop Score): 2.98075x
+👁 Охваты: 1596239 | 🔄 Ретвиты: 528 | 💾 Закладки: 1663
+🖼 Наличие медиа: No
+🔗 ID Твита: 2030522386894946620
+📝 Текст: OpenClaw 2026.3.7 🦞  ⚡ GPT-5.4 + Gemini 3.1 Flash-Lite 🤖 ACP bindings survive restarts 🐳 Slim Docker multi-stage builds 🔐 SecretRef for gateway auth 🔌 Pluggable context engines 📸 HEIF image support 💬 Zalo channel fixes  We don't do small releases. https://t.co/EcCqU6Q6nx
+--------------------------------------------------------------------------------
+[44] 🏢 @higgsfield (Подписчиков: 73611) | Дата: 2026-02-19
+📊 Доля охвата от аудитории (Flop Score): 3.41651x
+👁 Охваты: 251493 | 🔄 Ретвиты: 474 | 💾 Закладки: 333
+🖼 Наличие медиа: No
+🔗 ID Твита: 2024562515871469605
+📝 Текст: Introducing Higgsfield SOUL 2.0.  Our latest photo model, designed for creative, fashion-aware, culture-native generation.  20+ curated presets, next-level character consistency with Soul ID and Reference mode enabled.  Start creating with fast-free generations NOW. https://t.co/GIUOYNEWMY
+--------------------------------------------------------------------------------
+[45] 🏢 @higgsfield (Подписчиков: 73381) | Дата: 2026-05-06
+📊 Доля охвата от аудитории (Flop Score): 3.42608x
+👁 Охваты: 251409 | 🔄 Ретвиты: 252 | 💾 Закладки: 2268
+🖼 Наличие медиа: No
+🔗 ID Твита: 2052026995064913974
+📝 Текст: Introducing Hooks by Marketing Studio.  25+ hook variations for UGC videos, including cold opens, POV setups, pattern interrupts, and story hooks.  Available on the platform and through MCP on Claude for one-off generations or batch jobs. Supercharged by Marketing Skills. https://t.co/tej7rmIuoL
+--------------------------------------------------------------------------------
+[46] 🏢 @openclaw (Подписчиков: 535515) | Дата: 2026-03-23
+📊 Доля охвата от аудитории (Flop Score): 3.50146x
+👁 Охваты: 1875086 | 🔄 Ретвиты: 606 | 💾 Закладки: 2370
+🖼 Наличие медиа: No
+🔗 ID Твита: 2036043904949330407
+📝 Текст: OpenClaw 2026.3.22 🦞  🏪 ClawHub plugin marketplace 🤖 MiniMax M2.7, GPT-5.4-mini/nano + per-agent reasoning 💬 /btw side questions 🏖️ OpenShell + SSH sandboxes 🌐 Exa, Tavily, Firecrawl search  This release is so big it needs its own table of contents. https://t.co/XvRbXEduGC
+--------------------------------------------------------------------------------
+[47] 🏢 @higgsfield (Подписчиков: 73381) | Дата: 2026-05-06
+📊 Доля охвата от аудитории (Flop Score): 3.62293x
+👁 Охваты: 265854 | 🔄 Ретвиты: 219 | 💾 Закладки: 2284
+🖼 Наличие медиа: No
+🔗 ID Твита: 2052074582107160740
+📝 Текст: Higgsfield + Claude Cowork + Meta = the new ad stack.  One agent runs competitor research, creative generation, ad launch, and scaling across two MCPs.  Higgsfield's Marketing Skills repo on GitHub is the layer behind the high-quality output.  https://t.co/3CNPbjIfil
+--------------------------------------------------------------------------------
+[48] 🏢 @higgsfield (Подписчиков: 73624) | Дата: 2026-03-24
+📊 Доля охвата от аудитории (Flop Score): 3.71138x
+👁 Охваты: 273247 | 🔄 Ретвиты: 469 | 💾 Закладки: 324
+🖼 Наличие медиа: No
+🔗 ID Твита: 2036585477453852689
+📝 Текст: Chat, is this REAL?  New social network just dropped - meet Higgsfield Chat 🧩  A full social platform within Higgsfield. Generate together in teams with built-in text, audio, and video chat. Create private or public projects and share your work with the community 🤝  You can https://t.co/AuR94PLVuN
+--------------------------------------------------------------------------------
+[49] 🏢 @higgsfield (Подписчиков: 73383) | Дата: 2026-05-04
+📊 Доля охвата от аудитории (Flop Score): 4.39339x
+👁 Охваты: 322400 | 🔄 Ретвиты: 305 | 💾 Закладки: 2427
+🖼 Наличие медиа: No
+🔗 ID Твита: 2051346056039039487
+📝 Текст: Meet Higgsfield CLI + Marketing Skills.  Instead of burning tokens on bloated schemas, or shipping broken creative at scale, the CLI keeps agent spend lean and Skills keep output high quality.  Pairs with Сodex, Claude Code, Openclaw etc.  npx skills add higgsfield-ai/skills https://t.co/QHngvkFBE9
+--------------------------------------------------------------------------------
+[50] 🏢 @higgsfield (Подписчиков: 73611) | Дата: 2026-04-16
+📊 Доля охвата от аудитории (Flop Score): 4.81610x
+👁 Охваты: 354518 | 🔄 Ретвиты: 242 | 💾 Закладки: 152
+🖼 Наличие медиа: No
+🔗 ID Твита: 2044881968807203084
+📝 Текст: Meet Seedance 2.0 in 1080p.  WE ARE SEEDANCE MAXXING.  Full HD Seedance 2.0 is rolling out to all Higgsfield features.  World's best model - gotten even better. https://t.co/01J2BX10AN
+--------------------------------------------------------------------------------
+[51] 🏢 @higgsfield (Подписчиков: 73611) | Дата: 2026-03-19
+📊 Доля охвата от аудитории (Flop Score): 11.66850x
+👁 Охваты: 858930 | 🔄 Ретвиты: 905 | 💾 Закладки: 1045
+🖼 Наличие медиа: No
+🔗 ID Твита: 2034697540508295332
+📝 Текст: 🧩 We just saved $100,000,000 in 4 days making this AI movie  Introducing Higgsfield Original Series - world's first complete AI streaming platform showcasing next generation AI filmmakers.  Discover AI films and series and vote on which of the teasers gets continued.  Revolution https://t.co/ivGkcQVvI8
+--------------------------------------------------------------------------------
+[52] 🏢 @higgsfield (Подписчиков: 73369) | Дата: 2026-05-13
+📊 Доля охвата от аудитории (Flop Score): 17.43015x
+👁 Охваты: 1278833 | 🔄 Ретвиты: 355 | 💾 Закладки: 3457
+🖼 Наличие медиа: No
+🔗 ID Твита: 2054635768967221641
+📝 Текст: Introducing Higgsfield Supercomputer  The first ever cloud-native, self-learning AI agent for end-to-end task execution.  40+ built-in tools. Three layers of memory. Access via browser or Telegram.  Powered by enhanced Hermes Agent. https://t.co/ZgWQBcjhk3
+--------------------------------------------------------------------------------
+[53] 🏢 @higgsfield (Подписчиков: 73391) | Дата: 2026-04-22
+📊 Доля охвата от аудитории (Flop Score): 21.93856x
+👁 Охваты: 1610093 | 🔄 Ретвиты: 339 | 💾 Закладки: 2798
+🖼 Наличие медиа: No
+🔗 ID Твита: 2046969806340198906
+📝 Текст: Meet Higgsfield Marketing Studio, powered by Hermes Agent. UGC era for your vibe-coded products is here.  You can now create viral UGC ads for your website or app in a few clicks and distribute them at unmatched speed.  It's time to go global. https://t.co/89bXPWUJT4
+--------------------------------------------------------------------------------
+[54] 🏢 @higgsfield (Подписчиков: 73613) | Дата: 2026-04-01
+📊 Доля охвата от аудитории (Flop Score): 23.76095x
+👁 Охваты: 1749115 | 🔄 Ретвиты: 325 | 💾 Закладки: 524
+🖼 Наличие медиа: No
+🔗 ID Твита: 2039342184143708575
+📝 Текст: Meet Higgsfield CINEMA STUDIO 3.0 with UP TO 65% OFF.  This is Cinema Studio at its peak. Happy birthday to us.  Cinematic reasoning &amp; Ultimate realism. Next-level AI filmmaking with native audio. A faster workflow made for high-quality production.  Available exclusively on https://t.co/qhI6YTQAqP
+--------------------------------------------------------------------------------
+[55] 🏢 @AnthropicAI (Подписчиков: 1279116) | Дата: 2026-04-07
+📊 Доля охвата от аудитории (Flop Score): 24.43884x
+👁 Охваты: 31260116 | 🔄 Ретвиты: 6697 | 💾 Закладки: 15662
+🖼 Наличие медиа: No
+🔗 ID Твита: 2041578392852517128
+📝 Текст: Introducing Project Glasswing: an urgent initiative to help secure the world’s most critical software.  It’s powered by our newest frontier model, Claude Mythos Preview, which can find software vulnerabilities better than all but the most skilled humans. https://t.co/NQ7IfEtYk7
+--------------------------------------------------------------------------------
+[56] 🏢 @higgsfield (Подписчиков: 73376) | Дата: 2026-05-09
+📊 Доля охвата от аудитории (Flop Score): 26.39514x
+👁 Охваты: 1936770 | 🔄 Ретвиты: 543 | 💾 Закладки: 6011
+🖼 Наличие медиа: No
+🔗 ID Твита: 2053139109074657482
+📝 Текст: Higgsfield releases Virality Predictor  What does it mean: &gt; Upload any clip up to 15s &gt; Get viral potential, hook score &amp; hold rate &gt; See a heatmap of brain regions your clip activates &gt; Pair with Ad Reference for recreated videos  Available via MCP/CLI and on the platform. https://t.co/tDZUZC6eOZ
+--------------------------------------------------------------------------------
+[57] 🏢 @higgsfield (Подписчиков: 73616) | Дата: 2026-04-13
+📊 Доля охвата от аудитории (Flop Score): 50.89217x
+👁 Охваты: 3746478 | 🔄 Ретвиты: 505 | 💾 Закладки: 5130
+🖼 Наличие медиа: No
+🔗 ID Твита: 2043752265472004424
+📝 Текст: Introducing Higgsfield Marketing Studio powered by Seedance 2.0: a single workflow from product to finished ad.  Bring a product image or paste a product link, use an avatar from your photo or build one inside the tool, and generate your ad end-to-end in 9 ad styles - UGC, https://t.co/XHaVcTY7t4
+--------------------------------------------------------------------------------
